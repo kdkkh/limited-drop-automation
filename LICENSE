@@ -1,0 +1,34 @@
+Case-Study Repository License
+
+Copyright (c) 2026 Kihoon Kim
+
+This repository contains documentation, architectural descriptions, and embedded
+demonstration videos describing browser automation systems built and operated by
+the author between 2020 and 2022. NO SOURCE CODE IS DISTRIBUTED IN THIS
+REPOSITORY.
+
+The textual documentation in this repository (including but not limited to
+README.md and any architecture diagrams) is provided under the following terms:
+
+1. The documentation may be read, referenced, and quoted for the purpose of
+   evaluating the author's engineering experience and judgment.
+
+2. The documentation may not be redistributed, repackaged, or republished in
+   substantial form without prior written permission.
+
+3. The embedded video links remain the property of their respective YouTube
+   accounts and are subject to YouTube's terms of service.
+
+4. References to third-party brands (including but not limited to "Nike",
+   "SNKRS", and "Bithumb"/"Upbit"/"Binance" referenced from the sibling
+   repository) are used for descriptive identification only. No affiliation
+   with or endorsement by those parties is claimed or implied.
+
+5. The source code of the systems described herein is intentionally withheld
+   to prevent redistribution and downstream misuse. Code review under a
+   non-disclosure agreement may be arranged on a case-by-case basis for
+   bona-fide engineering evaluation.
+
+THIS REPOSITORY AND ITS DOCUMENTATION ARE PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND. THE AUTHOR DISCLAIMS ALL LIABILITY ARISING FROM ANY USE OR RELIANCE ON
+THE DOCUMENTATION.
